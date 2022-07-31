@@ -1,4 +1,4 @@
-_**Welcome to the Fam/Biz PI wiki!**_
+_**Welcome to the Fam/Biz Pi wiki!**_
 
 **System:**  
 * Raspberry Pi 4 2GB  
